@@ -1,0 +1,49 @@
+body{
+    font-family: Arial;
+    background-color: rgb(117, 160, 52);
+    color: rgb(240, 240, 136);
+}
+
+h1{
+    color: rgb(133, 121, 19);
+}
+
+a{
+    color: rgb(132, 0, 255);
+}
+
+a:hover{
+    color: rgb(255, 106, 0);
+}
+
+ul > li{
+    font-weight: bold;
+}
+
+ul li:hover{
+    color: rgb(0, 255, 255);
+}
+
+h1 + p{
+    background-color: blue;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+ul li:nth-child(4){
+    background-color: rgb(255, 0, 0);
+}
+
+p::first-letter{
+    font-size: larger;
+    color: rgb(255, 66, 98);
+    font-weight: bolder;
+}
+
+ul li::before{
+    content: "⭐";
+}
+
+a::after{
+    content: "⭐";
+}
